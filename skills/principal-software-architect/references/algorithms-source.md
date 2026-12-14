@@ -1,8 +1,7 @@
 # Grokking Algorithms — source digest
 
-**Primary source:** `Entendendo Algoritmos Um guia ilustrado para programadores e outros curiosos (Aditya Y. Bhargava).pdf` at the repository root  
 **Book:** *Grokking Algorithms*, Aditya Y. Bhargava  
-**Repository edition:** Portuguese, image-only PDF, 322 pages  
+**Edition:** Portuguese translation (*Entendendo Algoritmos*)  
 **Use:** Consult for algorithm vocabulary, problem-shape recognition, complexity trade-offs, and the source's 11-chapter map. Use `algorithm-selection-standards.md` for executable decision rules.
 
 This digest preserves the book's teaching path while adding production interpretation. The book is introductory: validate its simplified cost models against the target workload, language runtime, data distribution, and correctness contract.

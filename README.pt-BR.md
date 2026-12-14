@@ -24,8 +24,8 @@ Quando ativada, o agente age como um **Principal Software Architect**:
 - **Detecta padrões** e código **fora de padrão** (Clean Architecture `P-*` / `X-*`, GoF `G-*`, microsserviços `MS-*` / `X-MS-*`)
 - Emite uma **Architecture Baseline Line** para cada unidade analisada
 - Suporta **validação multiagente** (PRIMARY → ADVERSARY → SYNTH) antes do veredito final
-- Fundamenta Clean Architecture no digest Martin (`clean-architecture-source.md`, a partir do PDF do repositório)
-- Fundamenta design de objetos no digest GoF (`design-patterns-source.md`, PDF Gamma et al.)
+- Fundamenta Clean Architecture no digest Martin (`clean-architecture-source.md`)
+- Fundamenta design de objetos no digest GoF (`design-patterns-source.md`, Gamma et al.)
 - Fundamenta **prontidão de produção** multi-serviço no digest Fowler (`microservices-source.md`)
 - Destila *Clean Code* em padrões contextuais `CC-*` / `XC-*` com evidência e tooling do repositório
 - Emite uma **Code Baseline Line** para cada unidade de implementação inspecionada
@@ -159,8 +159,8 @@ principal-software-architect/
         ├── SKILL.md                # obrigatório — instruções + gatilhos
         ├── agents/openai.yaml      # metadados de UI Codex
         ├── references/             # carregar sob demanda
-        │   ├── clean-architecture-source.md   # digest PDF Martin
-        │   ├── design-patterns-source.md      # digest PDF GoF (G-*)
+        │   ├── clean-architecture-source.md   # digest Martin
+        │   ├── design-patterns-source.md      # digest GoF (G-*)
         │   ├── microservices-source.md        # production-ready Fowler (MS-*)
         │   ├── clean-architecture-patterns.md
         │   ├── clean-code-source.md           # digest Clean Code
@@ -194,11 +194,11 @@ principal-software-architect/
 | Descrição rica em gatilhos | Frontmatter lista quando auto-invocar |
 | Multi-harness | Mesmo `SKILL.md` para Claude/Grok; agent file é aditivo |
 | Idioma da conversa | Prosa para o usuário segue o chat; esqueletos P-*/G-*/MS-*/X-*/CC-* + BASELINE ficam estáveis |
-| Fonte Clean Architecture | Digest PDF em `clean-architecture-source.md` |
+| Fonte Clean Architecture | Digest em `clean-architecture-source.md` |
 | Padrões de projeto GoF | Digest do livro em `design-patterns-source.md` (`G-*`) |
 | Microsserviços production-ready | Digest Fowler em `microservices-source.md` (`MS-*` / `X-MS-*`) |
-| Fonte Clean Code | PDF destilado em orientação por capítulo e padrões contextuais |
-| Fonte de algoritmos | PDF destilado em seleção, complexidade, exatidão e validação |
+| Fonte Clean Code | Livro destilado em orientação por capítulo e padrões contextuais |
+| Fonte de algoritmos | *Entendendo Algoritmos* destilado em seleção, complexidade, exatidão e validação |
 | Fontes online canônicas | DDIA, DDD Reference, SEI/ATAM, Google SRE, AWS Builders’ Library, NIST, OWASP, Zalando/AIP, C4, arc42, Fowler, DORA e papers primários |
 | Roteamento por preocupação | References especialistas só quando o risco/decisão for material |
 | Multiagente | Protocolo PRIMARY / ADVERSARY / SYNTH para cruzamento |

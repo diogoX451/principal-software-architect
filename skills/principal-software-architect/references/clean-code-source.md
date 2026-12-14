@@ -1,8 +1,7 @@
 # Clean Code — source digest
 
-**Primary source:** `codigo-limpo-completo-pt_text.pdf` at the repository root  
 **Book:** *Clean Code: A Handbook of Agile Software Craftsmanship*, Robert C. Martin  
-**Edition in the repository:** Portuguese text extraction, 398 PDF pages  
+**Edition:** Portuguese translation  
 **Use:** Consult when a review or implementation needs code-level maintainability criteria. Use `clean-code-standards.md` for the executable catalog.
 
 This is a decision-oriented digest, not a replacement for the book. Preserve the author's intent while treating examples tied to Java or the period of publication as contextual. Repository conventions, language idioms, automated checks, and demonstrated behavior remain evidence.

@@ -1,11 +1,11 @@
 # Clean Architecture — source reference
 
-**Primary source (repo):** `Arquitetura Limpa PDF (Cópia limitada).pdf`  
+**Book:** *Clean Architecture: A Craftsman's Guide to Software Structure and Design*  
 **Author:** Robert C. Martin ("Uncle Bob")  
-**Form:** Portuguese Bookey-style summary of *Clean Architecture: A Craftsman's Guide to Software Structure and Design*  
+**Form:** Digest built from a Portuguese summary of the book  
 **Use in this skill:** Load when justifying Dependency Rule, SOLID, boundaries, screaming architecture, "details" (DB/Web/frameworks), or package organization. Pair with `clean-architecture-patterns.md` for `P-*` / `X-*` IDs.
 
-> **Quality note:** The PDF is a *summary*, not the full book. Some TOC lines are broken translations. Prefer principles below over marketing fluff or "life lessons" sections in the PDF. When in doubt, code evidence wins over the summary.
+> **Quality note:** The source was a *summary*, not the full book. Check the book before quoting it. When in doubt, code evidence wins over this digest.
 
 ---
 
@@ -202,7 +202,7 @@ Enforce encapsulation (compiler / package visibility). Public-everything → big
 
 ---
 
-## Chapter map (PDF TOC — for lookup)
+## Chapter map (for lookup)
 
 | Ch | Topic |
 |----|--------|
@@ -230,12 +230,4 @@ Enforce encapsulation (compiler / package visibility). Public-everything → big
 2. **Emit** `BASELINE` lines via catalog in `clean-architecture-patterns.md`.  
 3. **Challenge** with book-backed anti-patterns: Dependency Rule breaks, framework-screaming, services-as-architecture, logic in UI/DB, entity leakage, fragile tests.  
 4. **Suggest** strangler slices and partial boundaries — never "rewrite everything Clean Architecture."  
-5. **Cite** as: *Clean Architecture (Martin) via repo PDF summary* when principles drive a recommendation.
-
----
-
-## What to ignore in the PDF
-
-- Bookey ads, QR codes, "test free" banners  
-- Generic self-help "critical thinking" paragraphs that do not change technical decisions  
-- Broken auto-translated TOC lines (use the chapter map above)
+5. **Cite** as: *Clean Architecture* (Martin) when principles drive a recommendation.

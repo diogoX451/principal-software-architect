@@ -1,6 +1,6 @@
 # Production-Ready Microservices — source reference
 
-**Primary source (repo):** `Microsserviços prontos para a produção (Susan J. Fowler, traduzido por Claudio Adas) (z-lib.org).pdf`  
+**Book:** *Production-Ready Microservices*  
 **Author:** Susan J. Fowler  
 **Edition:** Portuguese (Novatec) of *Production-Ready Microservices* (O'Reilly, 2017)  
 **Use in this skill:** Load for multi-service design, production readiness audits, platform/ecosystem reviews, SRE-adjacent architecture gates, and “should we split this service?” decisions. Pair with `clean-architecture-source.md` (policy boundaries), `design-patterns-source.md` (object structure), and `clean-architecture-patterns.md` (`P-*` / `X-*`).
@@ -334,7 +334,7 @@ Do not recommend a new microservice without: (1) independent failure boundary, (
 1. **Decide carve-up** with CA/SoT first; refuse fashion splits.  
 2. **Audit** existing or proposed services with Appendix A groups → `MS-*` / `X-MS-*`.  
 3. **Prioritize** pipeline, health/discovery, deps fallbacks, monitoring before polish docs.  
-4. **Cite** as: *Production-Ready Microservices (Fowler) via repo PDF* when standards drive the call.  
+4. **Cite** as: *Production-Ready Microservices* (Fowler) when standards drive the call.  
 5. **Language:** explain in conversation language; keep `MS-*` / `X-MS-*` IDs stable.
 
 ---
@@ -356,7 +356,7 @@ Do not recommend a new microservice without: (1) independent failure boundary, (
 
 ---
 
-## 16. What not to do with the PDF
+## 16. What not to do with this source
 
 - Do not treat “production-ready checklist” as permission to explode a modular monolith  
 - Do not skip CA Dependency Rule because ops metrics are green  
