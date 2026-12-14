@@ -75,7 +75,10 @@ Installs into:
 |---------|------|
 | Claude Code | `~/.claude/skills/principal-software-architect/` |
 | Grok | `~/.grok/skills/principal-software-architect/` |
-| Codex (opt-in) | `INSTALL_CODEX=1 ./scripts/install.sh` |
+| Codex (when `~/.codex` exists) | `~/.codex/skills/principal-software-architect/` |
+
+Set `INSTALL_CLAUDE`, `INSTALL_GROK` or `INSTALL_CODEX` to `1` or `0` to choose
+the harnesses, for example `INSTALL_GROK=0 ./scripts/install.sh`.
 
 ### Manual
 

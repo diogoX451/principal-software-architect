@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 # Install principal-software-architect skill into local agent harnesses.
+#
+# Claude Code and Grok are installed by default, Codex when ~/.codex exists.
+# Set INSTALL_CLAUDE, INSTALL_GROK or INSTALL_CODEX to 1 or 0 to override.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -21,22 +24,24 @@ install_dir() {
 }
 
 # Claude Code / Cursor-style skills
-if [[ -d "$HOME/.claude" ]] || [[ "${INSTALL_CLAUDE:-1}" == "1" ]]; then
+if [[ "${INSTALL_CLAUDE:-1}" == "1" ]]; then
   install_dir "$HOME/.claude/skills/principal-software-architect"
 fi
 
 # Grok
-if [[ -d "$HOME/.grok" ]] || [[ "${INSTALL_GROK:-1}" == "1" ]]; then
+if [[ "${INSTALL_GROK:-1}" == "1" ]]; then
   install_dir "$HOME/.grok/skills/principal-software-architect"
 fi
 
-# Codex (if skills dir exists or forced)
-if [[ -d "$HOME/.codex" ]] || [[ "${INSTALL_CODEX:-0}" == "1" ]]; then
+# Codex
+codex_default=0
+if [[ -d "$HOME/.codex" ]]; then codex_default=1; fi
+if [[ "${INSTALL_CODEX:-$codex_default}" == "1" ]]; then
   install_dir "$HOME/.codex/skills/principal-software-architect"
 fi
 
 # Optional: Claude agent definition
-if [[ -f "$AGENT_SRC" ]] && [[ -d "$HOME/.claude" ]]; then
+if [[ "${INSTALL_CLAUDE:-1}" == "1" ]] && [[ -f "$AGENT_SRC" ]]; then
   mkdir -p "$HOME/.claude/agents"
   cp "$AGENT_SRC" "$HOME/.claude/agents/principal-software-architect.md"
   echo "installed agent → $HOME/.claude/agents/principal-software-architect.md"
