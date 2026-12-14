@@ -17,3 +17,5 @@ jobs:
         run: python3 scripts/validate.py
       - name: Lint shell scripts
         run: shellcheck scripts/*.sh
+      - name: Test installer
+        run: bash scripts/test_install.sh
