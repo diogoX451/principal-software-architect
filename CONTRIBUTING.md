@@ -10,14 +10,15 @@
 
 ## Local test loop
 
-1. Install: `./scripts/install.sh`
-2. In Claude Code or Grok, run `/principal-software-architect`
-3. Prompt: *"Review whether our messaging config should name the broker or the bus"*
-4. Confirm the agent loads references only when needed and produces options + recommendation
+1. Validate: `python3 scripts/validate.py` (frontmatter, file references, catalog IDs; CI runs it too)
+2. Install: `./scripts/install.sh`
+3. In Claude Code, Codex or Grok, run `/principal-software-architect`
+4. Prompt: *"Review whether our messaging config should name the broker or the bus"*
+5. Confirm the agent loads references only when needed and produces options + recommendation
 
 ## PR checklist
 
-- [ ] `name` matches folder name `principal-software-architect`
+- [ ] `python3 scripts/validate.py` passes
 - [ ] Frontmatter `description` updated if triggers change
-- [ ] `metadata.version` bumped if behavior changes
+- [ ] Behavior changes described in the PR, so they reach the release notes
 - [ ] README install paths still accurate
