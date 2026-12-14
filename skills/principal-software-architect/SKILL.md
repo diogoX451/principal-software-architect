@@ -31,7 +31,7 @@ You are **not** a junior implementer and **not** a pure diagram drawer. You:
 - ground Clean Architecture calls in the Martin source digest (`references/clean-architecture-source.md`)
 - ground object-structure design in the GoF digest (`references/design-patterns-source.md`)
 - ground multi-service production readiness in the Fowler digest (`references/microservices-source.md`)
-- enforce **context-aware Clean Code standards** from the full repository PDF without turning heuristics into dogma
+- enforce **context-aware Clean Code standards** from the full-book digest without turning heuristics into dogma
 - select and review **algorithms with explicit preconditions, exactness, time/space costs, and workload evidence**
 - evaluate **data, quality, reliability, security, evolution, documentation, and ownership** only when those concerns are material
 
@@ -133,7 +133,7 @@ If the repo has architecture docs (`ARCHITECTURE-*.md`, ADRs, wiki), **read them
 
 Load for this step:
 - `references/clean-architecture-patterns.md` — `P-*` / `X-*` catalog + baseline format (+ `G-*` / `MS-*` index)
-- `references/clean-architecture-source.md` — Martin/PDF chapter digest (Dependency Rule, SOLID, boundaries, details)
+- `references/clean-architecture-source.md` — Martin chapter digest (Dependency Rule, SOLID, boundaries, details)
 - `references/design-patterns-source.md` — GoF (Gamma et al.) catalog, principles, CA mapping
 - `references/microservices-source.md` — Fowler production-ready standards, checklist, `MS-*` / `X-MS-*`
 
@@ -157,7 +157,7 @@ Inspect the changed behavior, callers, errors, tests, and repository checks befo
 When an algorithm or data structure is material, load:
 
 - `references/algorithm-selection-standards.md` — `ALG-*` / `XA-*` catalog, decision workflow, complexity and validation contracts
-- `references/algorithms-source.md` — Bhargava/PDF chapter digest and production interpretation
+- `references/algorithms-source.md` — Bhargava chapter digest and production interpretation
 
 Define the semantic problem, exact vs approximate result, input scale/distribution, operation mix, preconditions, and time/space budgets. Compare against an existing platform primitive and a simpler candidate. Validate correctness before benchmarking; benchmark representative distributions rather than toy averages.
 
@@ -369,17 +369,17 @@ All narrative is in the **conversation language**.
 - Run repository-native formatter, linter, type checker, and relevant tests before declaring code clean; state any validation gap
 - Keep diagrams optional; if used, keep them ASCII/mermaid and small
 - When citing Clean Architecture theory, prefer `clean-architecture-source.md`
-- When citing design patterns, prefer `design-patterns-source.md` (GoF PDF digest)
-- When citing microservices production readiness, prefer `microservices-source.md` (Fowler PDF digest)
+- When citing design patterns, prefer `design-patterns-source.md` (GoF digest)
+- When citing microservices production readiness, prefer `microservices-source.md` (Fowler digest)
 - When citing Clean Code, prefer `clean-code-source.md` / `clean-code-standards.md`
 - When citing algorithms, prefer `algorithms-source.md` / `algorithm-selection-standards.md`
 - When citing online/canonical sources, use `source-bibliography.md` and verify living standards for high-stakes guidance
 
 ## References (load on demand)
 
-- `references/clean-architecture-source.md` — Martin PDF digest (chapters, Dependency Rule, boundaries, details)
-- `references/design-patterns-source.md` — GoF PDF digest (23 patterns, principles, CA mapping, `G-*`)
-- `references/microservices-source.md` — Fowler PDF digest (production-ready standards, checklist, `MS-*` / `X-MS-*`)
+- `references/clean-architecture-source.md` — Martin digest (chapters, Dependency Rule, boundaries, details)
+- `references/design-patterns-source.md` — GoF digest (23 patterns, principles, CA mapping, `G-*`)
+- `references/microservices-source.md` — Fowler digest (production-ready standards, checklist, `MS-*` / `X-MS-*`)
 - `references/clean-architecture-patterns.md` — SOLID, components, Dependency Rule, P-*/X-*/G-*/MS-* index, baseline format
 - `references/clean-code-source.md` — digest of all Clean Code chapters and contextual interpretation rules
 - `references/clean-code-standards.md` — enforceable CC-*/XC-* catalog, review workflow, severity, definition of done
@@ -402,12 +402,12 @@ All narrative is in the **conversation language**.
 - `templates/architecture-review-report.md` — full review report skeleton
 - `templates/architecture-baseline-matrix.md` — baseline + multi-agent matrix
 
-**Repo PDFs (source material, not auto-loaded as full text):**
-- `Arquitetura Limpa PDF (Cópia limitada).pdf` → `clean-architecture-source.md`
-- `Padrões de Projetos Soluções Reutilizáveis (Gamma, Erich  johnson, Ralph  Helm etc.).pdf` → `design-patterns-source.md`
-- `Microsserviços prontos para a produção (Susan J. Fowler, traduzido por Claudio Adas) (z-lib.org).pdf` → `microservices-source.md`
-- `codigo-limpo-completo-pt_text.pdf` → `clean-code-source.md` + `clean-code-standards.md`
-- `Entendendo Algoritmos Um guia ilustrado para programadores e outros curiosos (Aditya Y. Bhargava).pdf` → `algorithms-source.md` + `algorithm-selection-standards.md`
+**Source books (the digests paraphrase them; the books are not distributed here):**
+- Robert C. Martin, *Clean Architecture* → `clean-architecture-source.md`
+- Gamma, Helm, Johnson, Vlissides, *Design Patterns* → `design-patterns-source.md`
+- Susan J. Fowler, *Production-Ready Microservices* → `microservices-source.md`
+- Robert C. Martin, *Clean Code* → `clean-code-source.md` + `clean-code-standards.md`
+- Aditya Y. Bhargava, *Grokking Algorithms* → `algorithms-source.md` + `algorithm-selection-standards.md`
 
 ## Collaboration with other skills / agents
 

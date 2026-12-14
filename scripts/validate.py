@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the skill pack: frontmatter, file references and catalog IDs.
+"""Validate the skill pack: frontmatter, file references, sources and catalog IDs.
 
 Standard library only. Exits 1 and lists every problem found.
 """
@@ -54,6 +54,16 @@ def check_files(docs):
     return problems
 
 
+def check_sources(docs):
+    """Cite published works: a local PDF is not shipped, so nobody can follow it."""
+    return [
+        f"{path.name}:{number}: cites a local PDF, cite the published work instead"
+        for path, text in docs.items()
+        for number, line in enumerate(text.splitlines(), 1)
+        if ".pdf" in re.sub(r"https?://\S+", "", line).lower()
+    ]
+
+
 def check_ids(docs):
     defined = {
         match.group(1)
@@ -77,7 +87,12 @@ def check_ids(docs):
 
 def main():
     docs = {path: path.read_text(encoding="utf-8") for path in sorted(SKILL.rglob("*.md"))}
-    problems = check_frontmatter(docs[SKILL / "SKILL.md"]) + check_files(docs) + check_ids(docs)
+    problems = [
+        *check_frontmatter(docs[SKILL / "SKILL.md"]),
+        *check_files(docs),
+        *check_sources(docs),
+        *check_ids(docs),
+    ]
     print("\n".join(problems) or f"ok: {len(docs)} files")
     return 1 if problems else 0
 

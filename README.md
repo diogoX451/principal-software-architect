@@ -24,8 +24,8 @@ When activated, the agent behaves as a **Principal Software Architect**:
 - **Detects patterns** and **out-of-pattern** code (Clean Architecture `P-*` / `X-*`, GoF `G-*`, microservices `MS-*` / `X-MS-*`)
 - Emits an **Architecture Baseline Line** for every analyzed unit
 - Supports **multi-agent validation** (PRIMARY → ADVERSARY → SYNTH) before final verdict
-- Grounds Clean Architecture in the Martin source digest (`clean-architecture-source.md`, from the repo PDF)
-- Grounds object design in the GoF digest (`design-patterns-source.md`, from the Gamma et al. PDF)
+- Grounds Clean Architecture in the Martin source digest (`clean-architecture-source.md`)
+- Grounds object design in the GoF digest (`design-patterns-source.md`, Gamma et al.)
 - Grounds multi-service **production readiness** in the Fowler digest (`microservices-source.md`)
 - Distills all chapters of *Clean Code* into contextual `CC-*` / `XC-*` standards backed by evidence and repository tooling
 - Emits a **Code Baseline Line** for every implementation unit inspected
@@ -159,8 +159,8 @@ principal-software-architect/
         ├── SKILL.md                # required — instructions + triggers
         ├── agents/openai.yaml      # Codex UI metadata
         ├── references/             # load on demand
-        │   ├── clean-architecture-source.md   # Martin PDF digest
-        │   ├── design-patterns-source.md      # GoF PDF digest (G-*)
+        │   ├── clean-architecture-source.md   # Martin digest
+        │   ├── design-patterns-source.md      # GoF digest (G-*)
         │   ├── microservices-source.md        # Fowler production-ready (MS-*)
         │   ├── clean-architecture-patterns.md
         │   ├── clean-code-source.md           # full-book decision digest
@@ -194,11 +194,11 @@ principal-software-architect/
 | Trigger-rich description | Frontmatter lists when to auto-invoke |
 | Multi-harness | Same `SKILL.md` for Claude/Grok; agent file is additive |
 | Conversation language | User-facing prose matches the chat; P-*/G-*/MS-*/X-*/CC-* + BASELINE skeletons stay stable |
-| Clean Architecture source | PDF digest in `clean-architecture-source.md` |
+| Clean Architecture source | Digest in `clean-architecture-source.md` |
 | GoF design patterns | Full book digest in `design-patterns-source.md` (`G-*`) |
 | Production-ready microservices | Fowler digest in `microservices-source.md` (`MS-*` / `X-MS-*`) |
-| Clean Code source | 398-page PDF distilled into chapter guidance and context-aware standards |
-| Algorithms source | 322-page image PDF distilled into selection, complexity, exactness, and validation rules |
+| Clean Code source | Full book distilled into chapter guidance and context-aware standards |
+| Algorithms source | *Grokking Algorithms* distilled into selection, complexity, exactness, and validation rules |
 | Canonical online sources | DDIA, DDD Reference, SEI/ATAM, Google SRE, AWS Builders’ Library, NIST, OWASP, Zalando/AIP, C4, arc42, Fowler, DORA and primary papers |
 | Concern routing | Specialist references load only when their risk/decision is material |
 | Multi-agent ready | PRIMARY / ADVERSARY / SYNTH protocol for cross-checks |

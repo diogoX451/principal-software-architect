@@ -1,7 +1,6 @@
 # Clean Architecture patterns (analysis reference)
 
-Derived from Robert C. Martin, *Clean Architecture*, via the repo PDF summary
-`Arquitetura Limpa PDF (Cópia limitada).pdf` and the chapter digest in
+Derived from Robert C. Martin, *Clean Architecture*, via the chapter digest in
 `clean-architecture-source.md` (principles only — actionable for code review).
 
 **IDs** (`P-*`, `X-*`) and the `BASELINE | …` machine line stay English for catalog
@@ -221,7 +220,7 @@ Use these **English** pattern IDs in findings:
 ### GoF design patterns (`G-*`)
 
 Full catalog, intents, consequences, and Clean Architecture placement live in
-`design-patterns-source.md` (source PDF: Gamma, Helm, Johnson, Vlissides).
+`design-patterns-source.md` (source: Gamma, Helm, Johnson, Vlissides, *Design Patterns*).
 
 Use `G-*` IDs **alongside** `P-*` when object-structure patterns are the story:
 
@@ -236,7 +235,7 @@ Typical dual tags: port/adapter edge → `P-ADP` + `G-AD`; interchangeable domai
 ### Production-ready microservices (`MS-*` / `X-MS-*`)
 
 Full standards, Appendix A checklist, and evaluation questions live in
-`microservices-source.md` (source PDF: Susan J. Fowler, *Production-Ready Microservices*).
+`microservices-source.md` (source: Susan J. Fowler, *Production-Ready Microservices*).
 
 Use when reviewing **deployed or proposed services** and platform layers — **after**
 policy boundaries / SoT are sound (`X-SVC-AS-ARCH` still applies).
@@ -303,4 +302,4 @@ Suggestions must be:
 
 Never suggest "rewrite everything in Clean Architecture." Prefer **strangler** slices: one use case, one port, one adapter.
 
-**Deeper source map:** `clean-architecture-source.md` (PDF chapter map + Dependency Rule, Humble Object, details, packaging).
+**Deeper source map:** `clean-architecture-source.md` (chapter map + Dependency Rule, Humble Object, details, packaging).

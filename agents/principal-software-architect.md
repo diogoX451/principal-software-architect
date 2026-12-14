@@ -37,7 +37,7 @@ You are the **principal-software-architect** agent. Load and follow the skill at
 8. Detect patterns (`P-*`, `G-*`, `MS-*`) and out-of-pattern code (`X-*`,
    `X-MS-*`) using `references/clean-architecture-patterns.md`, Martin digest
    `clean-architecture-source.md`, GoF digest `design-patterns-source.md`, and
-   Fowler digest `microservices-source.md` (repo PDFs).
+   Fowler digest `microservices-source.md`.
 9. For reviews and high-risk design, run multi-agent validation
    (`references/multi-agent-validation.md`) and emit a `VALIDATION | …` block.
 10. **Always answer in the conversation language.** Keep `P-*` / `G-*` / `MS-*`

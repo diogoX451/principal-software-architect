@@ -1,6 +1,6 @@
 # Design Patterns (GoF) — source reference
 
-**Primary source (repo):** `Padrões de Projetos Soluções Reutilizáveis (Gamma, Erich  johnson, Ralph  Helm etc.).pdf`  
+**Book:** *Design Patterns: Elements of Reusable Object-Oriented Software*  
 **Authors:** Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides (*Gang of Four*)  
 **Edition:** Portuguese translation (Bookman / Addison-Wesley) — *Design Patterns: Elements of Reusable Object-Oriented Software*  
 **Use in this skill:** Load when naming object structure, choosing creational/structural/behavioral mechanisms, reviewing over-patterning, or mapping GoF roles onto Clean Architecture circles. Pair with `clean-architecture-patterns.md` (`P-*` / `X-*`) and `clean-architecture-source.md`.
@@ -259,12 +259,12 @@ Never force a pattern: **no pattern** is valid when variation is not real (YAGNI
 3. **Place** them on Clean Architecture circles — reject patterns that break Dependency Rule.  
 4. **Compare** pattern options in design decisions with consequences, not fashion.  
 5. **Suggest** the smallest pattern (or none) that isolates the real axis of change.  
-6. **Cite** as: *Design Patterns (Gamma et al.) via repo PDF* when GoF drives the recommendation.  
+6. **Cite** as: *Design Patterns* (Gamma et al.) when GoF drives the recommendation.  
 7. **Language:** explain in conversation language; keep `G-*` / `P-*` / `X-*` IDs stable.
 
 ---
 
-## 13. What not to do with the PDF
+## 13. What not to do with this source
 
 - Do not dump full C++/Smalltalk sample code into reviews  
 - Do not treat the MVC chapter as “the architecture” for every app  

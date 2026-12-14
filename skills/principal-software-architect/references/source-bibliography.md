@@ -60,7 +60,7 @@ Use this file to locate source rationale and check whether a living standard has
 
 ## Algorithms
 
-- Aditya Bhargava, *Grokking Algorithms* (repo PDF digest → `algorithms-source.md`).
+- Aditya Bhargava, *Grokking Algorithms* (digest → `algorithms-source.md`).
 - Steven Skiena, *The Algorithm Design Manual*, 3rd ed.
 - Sedgewick and Wayne, *Algorithms*, 4th ed.: <https://algs4.cs.princeton.edu/home/>
 - CP-Algorithms: <https://cp-algorithms.com/>
